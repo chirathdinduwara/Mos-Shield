@@ -4,7 +4,7 @@ A mobile companion app for **Mos Shield Herbal Essential Oil**, built with React
 It helps users get the most out of the oil-burner routine: when to light it, how many drops to use,
 how long to burn, and how much oil is left.
 
-Developed as a contribution to the **Faculty of Business, Uwa Wellassa University**.
+Developed as a contribution to the **Faculty of Management, Uwa Wellassa University**.
 
 ## Features
 
