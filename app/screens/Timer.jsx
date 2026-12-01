@@ -615,7 +615,7 @@ function Stepper({ label, value, unit, min, max, step, disabled, onChange }) {
   );
 }
 
-function Timer({ suggestedDrops, initialDrops = 6, onClose }) {
+function Timer({ suggestedDrops, initialDrops = 5, onClose }) {
   const [drops, setDrops] = useState(clamp(initialDrops, MIN_DROPS, MAX_DROPS));
   const minutes = drops * DROP_MINUTES;
 

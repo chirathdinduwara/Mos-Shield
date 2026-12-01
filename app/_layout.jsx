@@ -18,15 +18,14 @@ export default function RootLayout() {
         contentStyle: { backgroundColor: COLORS.background },
       }}
     >
-      {/* Home draws its own green header, so hide the default one */}
       <Stack.Screen name="index" options={{ headerShown: false }} />
 
-      {/* Timer is full screen and dark, so the header floats over it with just a back arrow */}
       <Stack.Screen name="Timer" options={{ title: "Timer" }} />
 
       <Stack.Screen name="guides" options={{ title: "Guides" }} />
       <Stack.Screen name="scan" options={{ title: "Scan" }} />
       <Stack.Screen name="forecast" options={{ title: "Forecast" }} />
+      <Stack.Screen name="usage" options={{ title: "Usage" }} />
     </Stack>
   );
 }

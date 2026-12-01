@@ -24,6 +24,7 @@ const TILES = [
   },
   { label: "Scan", sub: "Check your bottle", icon: "qr-code", route: "/scan" },
   { label: "Guides", sub: "Scent and safety", icon: "leaf", route: "/guides" },
+  { label: "Usage", sub: "Track your oil", icon: "bar-chart", route: "/usage" },
 ];
 
 function HomeScreen() {
@@ -199,8 +200,14 @@ const styles = StyleSheet.create({
     justifyContent: "center",
   },
 
-  grid: { flexDirection: "row", gap: 12 },
+  grid: {
+    flexDirection: "row",
+    gap: 12,
+    flexWrap: "wrap",
+    justifyContent: "space-between",
+  },
   tile: {
+    width: "48%",
     flex: 1,
     backgroundColor: "#fff",
     borderRadius: 20,
