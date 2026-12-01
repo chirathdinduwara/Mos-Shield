@@ -1,4 +1,9 @@
 import { Stack } from "expo-router";
+import * as SplashScreen from "expo-splash-screen";
+import { useEffect } from "react";
+
+SplashScreen.preventAutoHideAsync();
+SplashScreen.setOptions({ duration: 400, fade: true });
 
 const COLORS = {
   green: "#0c2517",
@@ -6,6 +11,10 @@ const COLORS = {
 };
 
 export default function RootLayout() {
+  useEffect(() => {
+    const timer = setTimeout(() => SplashScreen.hideAsync(), 1500);
+    return () => clearTimeout(timer);
+  }, []);
   return (
     <Stack
       screenOptions={{
