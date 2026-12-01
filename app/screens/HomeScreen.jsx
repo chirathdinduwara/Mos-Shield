@@ -20,7 +20,7 @@ const TILES = [
     label: "Forecast",
     sub: "Evening activity",
     icon: "partly-sunny",
-    route: "/guides",
+    route: "/forecast",
   },
   { label: "Scan", sub: "Check your bottle", icon: "qr-code", route: "/scan" },
   { label: "Guides", sub: "Scent and safety", icon: "leaf", route: "/guides" },

@@ -1,3 +1,3 @@
-import Forecast from "./forecast";
+import Forecast from "./screens/Forecast";
 
 export default Forecast;
